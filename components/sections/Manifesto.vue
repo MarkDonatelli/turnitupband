@@ -166,7 +166,7 @@
 
     <!-- Centerpiece: blend in → stand out. Pinned on scroll, full-bleed. -->
     <div ref="scene" class="scene relative mt-20 md:mt-32" :class="`step-${step}`">
-      <div class="scene-frame relative flex h-[100svh] min-h-[560px] items-end overflow-hidden lg:items-center">
+      <div class="scene-frame relative flex h-[100svh] min-h-[560px] items-end overflow-hidden pt-[68px] md:pt-[84px] lg:items-center">
         <div class="absolute inset-0" aria-hidden="true">
           <picture>
             <source media="(orientation: portrait)" type="image/avif" srcset="/images/mo/standout-portrait.avif" />
@@ -184,7 +184,7 @@
         </div>
 
         <div class="container relative z-10 pb-[12svh] lg:pb-0">
-          <p class="scene-title font-serif leading-[0.92] tracking-[-0.02em] text-[clamp(48px,9.6vw,156px)]">
+          <p class="scene-title font-serif leading-[0.92] tracking-[-0.02em] text-[clamp(44px,min(9.6vw,12svh),156px)]">
             <span class="line-a block">We’re not here<br />to blend in.</span>
             <span class="line-b mt-[0.18em] block">
               <span class="lm block"><span class="mask-line block">We’re here</span></span>
