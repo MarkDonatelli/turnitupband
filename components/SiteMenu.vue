@@ -104,10 +104,10 @@
       role="dialog"
       aria-modal="true"
       aria-label="Site menu"
-      class="site-menu fixed inset-0 z-[80] flex flex-col overflow-y-auto bg-ink text-ivory lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,40%)] lg:overflow-hidden"
+      class="site-menu fixed inset-0 z-[80] flex flex-col overflow-y-auto bg-ink text-ivory lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,40%)] lg:grid-rows-1 lg:overflow-hidden"
     >
       <!-- Left column: bar, oversized links, details -->
-      <div class="relative flex min-h-full flex-col lg:static lg:min-h-0">
+      <div class="relative flex min-h-full flex-col lg:static lg:min-h-0 lg:overflow-y-auto lg:overscroll-contain">
         <!-- Mirrors the header. On desktop Close moves over the footage, top right. -->
         <div
           class="grid h-[68px] shrink-0 grid-cols-[1fr_auto] items-center gap-6 px-[22px] md:h-[84px] md:px-10 xl:px-14"
@@ -144,7 +144,7 @@
               <a
                 :href="item.href"
                 :data-first="i === 0 ? '' : undefined"
-                class="group/link flex items-start gap-4 py-1 font-display font-black uppercase leading-[0.9] tracking-[-0.005em] text-[clamp(48px,12vw,84px)] transition-colors duration-300 group-hover/list:text-ivory/30 hover:!text-ivory focus-visible:!text-ivory focus-visible:outline-none md:gap-6 lg:text-[clamp(64px,8.4vw,128px)]"
+                class="group/link flex items-start gap-4 py-1 font-display font-black uppercase leading-[0.9] tracking-[-0.005em] text-[clamp(48px,12vw,84px)] transition-colors duration-300 group-hover/list:text-ivory/30 hover:!text-ivory focus-visible:!text-ivory focus-visible:outline-none md:gap-6 lg:text-[clamp(56px,min(8.4vw,11vh),128px)]"
                 @click="go($event, item.href)"
               >
                 <span
